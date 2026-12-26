@@ -1,0 +1,13 @@
+# Local .terraform directories
+**/.terraform/*
+# .tfstate files
+*.tfstate
+*.tfstate.*
+# .tfstate files
+.terraform.lock.hcl
+.terraform.lock*
+# Your own email address
+*.auto.tfvars
+# Saved plans can contain passwords
+tfplan
+*.tfplan

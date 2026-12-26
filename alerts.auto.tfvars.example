@@ -1,0 +1,2 @@
+# Copy this file to alerts.auto.tfvars and put in your own address
+operator_email = "you@example.com"
